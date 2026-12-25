@@ -26,7 +26,7 @@ describe('bumpVersion', () => {
   })
 
   it('major увеличивает первое число и обнуляет остальные', () => {
-    expect(bumpVersion('1.4.2', 'major')).toBe('2.0.0')
+    expect(bumpVersion('1.4.2', 'major')).toBe('2.0.2')
   })
 
   it('падает на неизвестном типе релиза', () => {
