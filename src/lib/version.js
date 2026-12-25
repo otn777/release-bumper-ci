@@ -59,3 +59,4 @@ export function compareVersions(a, b) {
 
   return 0
 }
+const unused = 10;
